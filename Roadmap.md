@@ -1,5 +1,3 @@
-# Feature List
-
 ## Base Functionalities
 
 - [ ] timeout context manager (for some third-party lib doesn't provide timeout feature)
